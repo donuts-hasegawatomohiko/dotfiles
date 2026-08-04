@@ -1,0 +1,5 @@
+brew "gh"
+brew "neovim"
+brew "starship"
+brew "mise"
+brew "git"

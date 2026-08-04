@@ -1,0 +1,20 @@
+# starship 設定(https://starship.rs/config/)
+add_newline = true
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+
+[git_branch]
+symbol = " "
+
+[cmd_duration]
+min_time = 2000
+
+# コンテナ内かどうか表示される(dev containers で便利)
+[container]
+format = "[$symbol \\[$name\\]]($style) "

@@ -1,0 +1,8 @@
+# mise グローバル設定(https://mise.jdx.dev/configuration.html)
+# 例:
+# [tools]
+# node = "lts"
+# python = "3.13"
+
+[settings]
+experimental = false
