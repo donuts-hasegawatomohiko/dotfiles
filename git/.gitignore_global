@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+*.swp
+*.swo
+.idea/
+*.iml
+
+# misc
+*.log
+.env.local
